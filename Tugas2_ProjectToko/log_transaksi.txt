@@ -1,0 +1,4 @@
+[2026-12-09 10:49:47] Produk: Buku Tulis | Jumlah: 3 | Harga Satuan: 5000,00 | Total: 15000,00 | Sisa Stok: 17
+[2026-12-09 10:49:47] Produk: Pulpen Gel | Jumlah: 5 | Harga Satuan: 3500,00 | Total: 17500,00 | Sisa Stok: 30
+[2026-12-09 11:27:21] Produk: Buku Tulis | Jumlah: 3 | Harga Satuan: 5000,00 | Total: 15000,00 | Sisa Stok: 17
+[2026-12-09 11:27:21] Produk: Pulpen Gel | Jumlah: 5 | Harga Satuan: 3500,00 | Total: 17500,00 | Sisa Stok: 30
